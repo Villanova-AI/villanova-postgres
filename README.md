@@ -3,7 +3,7 @@ This container image includes PostgreSQL 14.1 SQL database server for general us
 
 ## Quick Start
 * Clone or download this repository
-* Go inside of directory,  `cd entando-postgres`
+* Go inside of directory,  `cd villanova-postgres`
 * Run this command `docker build -f Dockerfile.rocky8 -t (image:tag) .`
 * Run this command `docker build -f Dockerfile.ubi8 -t (image:tag) .`
 
